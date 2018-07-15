@@ -71,6 +71,9 @@
     $indexController = new IndexController();
     $results = $indexController->entrance(__DIR__ . '/../../sample/20003.png', 'local');
 
+    //支持直接传参数指定使用的方式
+    //$results = $indexController->entrance(__DIR__ . '/../../sample/20003.png', 'local','ZhengFangNormal');
+
     dump($results);
 ```
 
