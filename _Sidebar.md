@@ -1,6 +1,6 @@
 * [文档wiki结构](Home)
 * Get started (detail)
-    * Local (加载本地验证码)
+    * [Local (加载本地验证码)](Local-(加载识别本地验证码))
     * Online (下载和加载网络上的验证码)
     * Training (训练)
 * FAQ
