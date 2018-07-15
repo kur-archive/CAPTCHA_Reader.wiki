@@ -1,8 +1,6 @@
-# 加载和识别本地验证码
-
 > 需要确保安装了 Composer 以及 PHP 版本大于 7
 
-### 在使用 Composer 的项目中使用这个包
+## 在使用 Composer 的项目中使用这个包
 
 1. Composer 引入 kurisu/captcha_reader
 ```shell
@@ -47,7 +45,7 @@
 
 -----
 
-### 在未使用 Composer 的项目中使用这个包
+## 在未使用 Composer 的项目中使用这个包
 
 **需要安装Composer**
 
