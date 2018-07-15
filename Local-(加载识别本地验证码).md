@@ -1,4 +1,4 @@
-> 需要确保安装了 Composer 以及 PHP 版本大于 7
+> 需要确保安装了 Composer 以及 PHP 版本大于 7 以及安装了GD扩展
 
 ## 在使用 Composer 的项目中使用这个包
 
