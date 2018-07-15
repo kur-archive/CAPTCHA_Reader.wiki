@@ -1,3 +1,4 @@
+* [文档wiki结构](Home)
 * Get started (detail)
     * Local 
     * Online
