@@ -1,9 +1,9 @@
 wiki结构
 
 * Get started (detail)
-    * Local 
-    * Online
-    * Training
+    * Local (加载本地验证码)
+    * Online (下载和加载网络上的验证码)
+    * Training (训练)
 * FAQ
 * 文件结构和类结构
 * 按步骤介绍各个类
