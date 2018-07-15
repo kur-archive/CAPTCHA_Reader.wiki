@@ -1,8 +1,8 @@
 * [文档wiki结构](Home)
 * Get started (detail)
     * [Local (加载识别本地验证码)](Local-(加载识别本地验证码))
-    * Online (下载加载识别网络上的验证码)
-    * Training (训练)
+    * [Online (下载加载识别网络上的验证码)](Online (下载加载识别网络上的验证码))
+    * [Training (训练)](Training-(训练))
 * FAQ
 * 文件结构和类结构
 * 配置文件介绍
