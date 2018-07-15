@@ -88,7 +88,6 @@
     ```
 
 4. 开始训练
-
 执行命令，开始训练
 ``` shell
     php training/AddSamples/Test.php
