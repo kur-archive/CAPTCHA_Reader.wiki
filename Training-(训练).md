@@ -88,16 +88,16 @@
     ```
 
 4. 开始训练
-执行命令，开始训练
-``` shell
-    php training/AddSamples/Test.php
-```
+    执行命令，开始训练
+    ``` shell
+        php training/AddSamples/Test.php
+    ```
 
-这个脚本干的事就是 去获得一个 `training/AddSamples/AddSamplesAuto.php` 类实例，然后运行里面的 run 方法。
+    这个脚本干的事就是 去获得一个 `training/AddSamples/AddSamplesAuto.php` 类实例，然后运行里面的 run 方法。
 
-这个 `training/AddSamples/AddSamplesAuto.php` 类干的事情如下
-    * 遍历读取我们配置的 训练集和测试集 文件夹内的全部的图片文件路径
-    * 然后不断的使用 配置的方案去对 训练集中的文件 进行识别，若识别结果和实际结果一致，则通过，若未通过，则记录一段字符串到我们设置的字典文件中去，字典文件的路径在 `src/Dictionary`内
-    * 然后到了指定的阈值时，会使用测试集开始验证，并返回验证结果。（在 AddSamplesAuto.php 的 109 行修改阈值）
+    这个 `training/AddSamples/AddSamplesAuto.php` 类干的事情如下
+        * 遍历读取我们配置的 训练集和测试集 文件夹内的全部的图片文件路径
+        * 然后不断的使用 配置的方案去对 训练集中的文件 进行识别，若识别结果和实际结果一致，则通过，若未通过，则记录一段字符串到我们设置的字典文件中去，字典文件的路径在 `src/Dictionary`内
+        * 然后到了指定的阈值时，会使用测试集开始验证，并返回验证结果。（在 AddSamplesAuto.php 的 109 行修改阈值）
 
-当全部的训练文件用完或者识别率达到我们设定的值，则训练结束
+    当全部的训练文件用完或者识别率达到我们设定的值，则训练结束
