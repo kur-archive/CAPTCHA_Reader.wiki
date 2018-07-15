@@ -14,7 +14,7 @@
     * `neea.edu.cn验证码` => `NeeaNormal`
     * `天翼校园网登录验证码` => `TianYiNormal`
 
-3. 在 某个类中 中使用 (只是举个例子)
+3. 在某个类中使用 (只是举个例子)
 
 ```php
 <?php
@@ -60,7 +60,7 @@
     # 如果此处运行成功，会在输出 Success 的信息，并 CAPTCHA_Reader 目录下生成一个 verdor 文件夹
 ```
 
-3. 在脚本中引入
+3. 在脚本中使用
 ```php
 <?php
     //!! 这里的 autoload.php 路径需要自己配置
