@@ -1,0 +1,25 @@
+* Get started (detail)
+    * Local 
+    * Online
+    * Training
+* FAQ
+* 文件结构和类结构
+* 按步骤介绍各个类
+    * 获取文件
+    * 预处理（降噪）
+        * 正方
+        * 青果
+        * neea
+        * tianyi
+    * 切割
+        * 正方
+        * 青果
+        * neea
+        * tianyi
+    * 识别
+        * 正方
+        * 青果
+        * neea
+        * tianyi
+* 附录
+    * 部分毕业论文内容（用于开拓思路）
